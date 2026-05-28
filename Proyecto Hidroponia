@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+<title>Proyecto Hidroponia</title>
+
+<style>
+body{
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+  font-family:sans-serif;
+}
+
+.superior{
+  background-color:green;
+  color:white;
+  padding:20px;
+  width:400px;
+  text-align:center;
+}
+
+.contenedor-inferior{
+  display:flex;
+  flex:1;
+}
+
+.lateral{
+  background-color:green;
+  width: 40px;
+  padding:20px;
+  border-right:2px solid #bdc3c7;
+}
+
+.contenido{
+  background-color:white;
+  flex:1;
+  padding:20px;
+  color:green;
+ 
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="superior">
+  <h1>Proyecto Hidroponia</h1>
+</div>
+
+<div class="contenedor-inferior">
+  <div class="lateral">
+     MENU
+      Pagina 2 <a href="Proyecto Hidroponia Page 2.html">Ir </a>
+      Pagina 3 <a href="Proyecto Hidroponia Page 3 .html">Ir </a>
+      Pagina 4 <a href="Proyecto Hidroponia Page 4.html">Ir </a>
+      Pagina 5 <a href="Proyecto Hidroponia Page 5.html">Ir </a>
+      Pagina 6 <a href="Proyecto Hidroponia Page 6.html">Ir </a>
+  </div>
+
+  <div class="contenido">
+      <center> 
+        <h1> INTRODUCCION </h1>
+        <img src="imagen.jpg" alt="Descripción de la imagen" width="300">
+        <h2> Este trabajo es con la finalidad de dar a conocer un poco mas de la hidroponia </h2>
+      </center>
+  </div>
+</div>
+  <audio src="audio/fondo-suave.mp3" autoplay loop>
+  </audio>
+
+
+</body>
+</html>
